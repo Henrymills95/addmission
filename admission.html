@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPCS</title>
+    <link rel="stylesheet" href="admission.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+</head>
+
+<body>
+
+    <!-- Secondary Header -->
+    <div class="secondary-header" id="secondaryHeader">
+        <div class="quick-links">
+            <a href="mailto:motherprovidenciasch@gmail.com"><i class="fas fa-envelope"></i>
+                motherprovidenciasch@gmail.com</a>
+            <a href="tel:+233207563043"><i class="fas fa-phone"></i> 0207563043</a>
+            <a href="tel:+233551111186"><i class="fas fa-phone"></i> 0551111186</a>
+            <a href="#"><i class="fas fa-map-marker-alt"></i> Adenta, New Legon(Rosa - Rosa)</a>
+            <a href="#"><i class="fas fa-clock"></i> 8:00am - 4:00pm (Mon-Fri)</a>
+        </div>
+        <div class="social-media">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search..." />
+            <a href="#" id="searchLink"><i class="fas fa-search"></i></a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="logo">
+            <img src="img/mlogo.png" alt="School Logo">
+            <h2>Mother Providencia Catholic School</h2>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav>
+            <ul class="desktop-menu">
+                <li><a href="../home/index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li>
+                    <a href="#"><i class="fas fa-info-circle"></i> About Us</a>
+                    <ul class="submenu">
+                        <li><a href="../head/head.html">Headmistress Message</a></li>
+                        <li><a href="../about us/about.html">Our History</a></li>
+                        <li><a href="../board/board.html">School Management</a></li>
+                        <li><a href="../student/std.html">Student Leadership</a></li>
+                        <li><a href="../School anthem/anthem.html">School Anthem/Hymn</a></li>
+                        <li><a href="../Hall-of-fame/hall-of-fame.html">Alumni / Hall Of Fame</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#"><i class="fas fa-book"></i> Academics</a>
+                    <ul class="submenu">
+                        <li><a href="../Academics/curriculum.html">Curriculum</a></li>
+                        <li><a href="../staff/staff.html">Staff / Department</a></li>
+                        <li><a href="../Academics/presch/presch.html">Pre-School</a></li>
+                        <li><a href="../Academics/primary/primary.html">Primary</a></li>
+                        <li><a href="../Academics/jhs/jhs.html">JHS</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-newspaper"></i> News & Events +</a>
+                    <ul class="submenu">
+                        <li><a href="/latest news/latest1.html">News and Updates</a></li>
+                        <li><a href="#">Archived News</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-user"></i> Admissions +</a>
+                    <ul class="submenu">
+                        <li><a href="../admission/admission.html">Admission Procedure</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="../pta/facility.html"><i class="fas fa-school"></i> Facilities </a>
+                </li>
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-heart"></i> Activities +</a>
+                    <ul class="submenu">
+                        <li><a href="/Activities/activities.html">Spiritual & Social Guidance</a></li>
+                    </ul>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-image"></i> Gallery</a>
+                    <ul class="submenu">
+                        <li><a href="../gallery/gallery.html">Photo Gallery</a></li>
+                        <li><a href="../gallery/gallery.html">Video Gallery</a></li>
+                    </ul>
+                </li>
+                <li><a href="../contact/contact.html"><i class="fas fa-phone"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="img/mlogo.png" alt="School Logo" height="50">
+            <h2>Mother Providencia Catholic School</h2>
+            <button class="close-menu-btn" id="closeMenuBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <ul class="mobile-nav">
+            <li>
+                <a href="../home/index.html">
+                    <span><i class="fas fa-home"></i> Home</span>
+                </a>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-info-circle"></i> About Us</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../head/head.html">Headmistress Message</a></li>
+                    <li><a href="../about us/about.html">Our History</a></li>
+                    <li><a href="../board/board.html">School Management</a></li>
+                    <li><a href="../student/std.html">Student Leadership</a></li>
+                    <li><a href="../School anthem/anthem.html">School Anthem/Hymn</a></li>
+                    <li><a href="../Hall-of-fame/hall-of-fame.html">Alumni / Hall Of Fame</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-book"></i> Academics</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../Academics/curriculum.html">Curriculum</a></li>
+                    <li><a href="../staff/staff.html">Staff / Department</a></li>
+                    <li><a href="../Academics/presch/presch.html">Pre-School</a></li>
+                    <li><a href="../Academics/primary/primary.html">Primary</a></li>
+                    <li><a href="../Academics/jhs/jhs.html">JHS</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-newspaper"></i> News & Events</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="/latest news/latest1.html">News and Updates</a></li>
+                    <li><a href="#">Archived News</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-user"></i> Admissions</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../admission/admission.html">Admission Procedure</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="/pta/facility.html">
+                    <span><i class="fas fa-user"></i> Facilities</span>
+                </a>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-heart"></i> Activities</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../Activities/activities.html">Spiritual & Social Guidance</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-image"></i> Gallery</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../gallery/gallery.html">Photo Gallery</a></li>
+                    <li><a href="#"><Video> Gallery</Video></a></li>
+                </ul>
+            </li>
+            <li><a href="../contact/contact.html"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </ul>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const closeMenuBtn = document.getElementById('closeMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuOverlay = document.getElementById('menuOverlay');
+            const submenuTriggers = document.querySelectorAll('.submenu-trigger');
+
+            // Toggle mobile menu
+            function toggleMobileMenu() {
+                mobileMenu.classList.toggle('active');
+                menuOverlay.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            }
+
+            // Toggle submenus
+            submenuTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const submenu = this.parentElement.nextElementSibling;
+                    const icon = this.querySelector('i');
+
+                    submenu.classList.toggle('active');
+                    icon.classList.toggle('fa-chevron-down');
+                    icon.classList.toggle('fa-chevron-up');
+                });
+            });
+
+            // Swipe to close functionality
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            mobileMenu.addEventListener('touchstart', function (e) {
+                touchStartX = e.changedTouches[0].screenX;
+            }, false);
+
+            mobileMenu.addEventListener('touchend', function (e) {
+                touchEndX = e.changedTouches[0].screenX;
+                if (touchStartX - touchEndX > 100) {
+                    toggleMobileMenu();
+                }
+            }, false);
+
+            // Event listeners
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            closeMenuBtn.addEventListener('click', toggleMobileMenu);
+            menuOverlay.addEventListener('click', toggleMobileMenu);
+
+            // Sticky header
+            window.addEventListener('scroll', function () {
+                const secondaryHeader = document.getElementById('secondaryHeader');
+                const mainHeader = document.getElementById('mainHeader');
+
+                if (window.scrollY > 100) {
+                    secondaryHeader.style.top = '-50px';
+                    mainHeader.classList.add('fixed');
+                } else {
+                    secondaryHeader.style.top = '0';
+                    mainHeader.classList.remove('fixed');
+                }
+            });
+        });
+    </script>
+    <!-- MIDDLE BANNER -->
+    <section id="cleanBannerSlider" class="clean-banner-wrapper">
+        <img src="img/bannn.png" class="clean-slide show" alt="Banner 1">
+        <img src="img/ba11.png" class="clean-slide" alt="Banner 2">
+        <img src="img/ban12.png" class="clean-slide" alt="Banner 3">
+        <img src="img/ban3.png" class="clean-slide" alt="Banner 4">
+    </section>
+
+
+
+    <!-- MIDDLE BANNER -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const slides = document.querySelectorAll(".clean-slide");
+            let currentIndex = 0;
+
+            function showNextSlide() {
+                slides[currentIndex].classList.remove("show");
+                currentIndex = (currentIndex + 1) % slides.length;
+                slides[currentIndex].classList.add("show");
+            }
+
+            setInterval(showNextSlide, 3000);
+        });
+    </script>
+
+
+    <div style="background-color: #3610a0; padding: 10px;">
+        <marquee scrollamount="5" width="100%" style="color: white;">
+            “Education is the most powerful weapon which you can use to change the world.” – Nelson Mandela
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            📅 2025 Admissions Now Open! Enroll Today and Join the Journey of Excellence.
+        </marquee>
+    </div>
+
+
+
+
+    <!-- Admission Section -->
+    <section class="admission-info">
+        <!-- Requirements Column -->
+        <div class="info-box">
+            <h2>Admission Requirements</h2>
+            <p>Download our complete admission requirements document containing all necessary information about the
+                application process, required documents, and important deadlines.</p>
+
+            <!-- PDF Download Button -->
+            <a href="admission-requirements.pdf" download class="download-btn">
+                <i class="fas fa-download"></i> Download PDF
+            </a>
+
+            <!-- Contact Information Section -->
+            <div class="contact-info">
+                <h3 style="color: #2c3e50; margin-bottom: 20px; text-align: center;">Admission Office Contacts</h3>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Phone</h3>
+                        <div class="ghana-phone">
+                            <a href="tel:+233207563043">020 756 3043</a>
+                            <a href="tel:+233551111186">055 111 1186</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Email</h3>
+                        <a href="mailto:motherprovidenciasch@gmail.com?subject=Admission Inquiry&body=Dear Mother Providencia School Admissions Team,"
+                            class="email-link">motherprovidenciasch@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Office Hours</h3>
+                        <p>Monday-Friday: 8:00 AM - 4:30 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h3>Location</h3>
+                        <p>Mother Providencia Catholic School</p>
+                        <p>Adenta, New Legon(Rosa - Rosa)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQs Column -->
+        <div class="info-box">
+            <h2>Admission FAQs</h2>
+
+            <div class="faq-item">
+                <details>
+                    <summary>What documents are required for application?</summary>
+                    <p>You'll need to submit academic transcripts or reports, recommendation letters, a completed
+                        application form,
+                        birth certificate, and two passport-sized photographs.</p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>When is the application deadline?</summary>
+                    <p>Applications for this academic year is still in pregress. However early applications are
+                        encouraged.</p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>Is there an application fee?</summary>
+                    <p>Yes, there is a non-refundable application fee of GHS 150. Fee waivers are available for
+                        qualifying families.</p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>When will we receive admission decisions?</summary>
+                    <p>Admission decisions are typically sent out within 1 weeks after all required documents have been
+                        received that is via school premise purchase.</p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>How can we schedule a campus tour?</summary>
+                    <p>You can schedule a tour by calling our admissions office at <a href="tel:+233207563043">020 756
+                            3043</a> or <a href="tel:+233551111186">055 111 1186</a>, or emailing <a
+                            href="mailto:motherprovidenciasch@gmail.com?subject=Campus Tour Request&body=Dear Admissions Team, I would like to schedule a campus tour. Please let me know available dates and times. Thank you,">motherprovidenciasch@gmail.com</a>.
+                    </p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>What payment methods do you accept?</summary>
+                    <p>We accept mobile money (MTN, Vodafone, AirtelTigo), bank transfers, and cash payments at our
+                        accounts office.</p>
+                </details>
+            </div>
+
+            <div class="faq-item">
+                <details>
+                    <summary>Who should I contact with questions?</summary>
+                    <p>Our admissions team is happy to help! Contact us at <a
+                            href="mailto:motherprovidenciasch@gmail.com?subject=Admission Question&body=Dear Admissions Team,">motherprovidenciasch@gmail.com</a>
+                        or call <a href="tel:+233207563043">020 756 3043</a> / <a href="tel:+233551111186">055 111
+                            1186</a>.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER  -->
+    <footer class="footer-area">
+        <div class="footer-wave-box">
+            <div class="footer-wave footer-animation"></div>
+        </div>
+        <div class="main">
+            <div class="footer">
+
+                <div class="single-footer logo-footer">
+                    <img src="img/logo.jpg" alt="School Logo" class="footer-logo">
+                    <!-- replace img path and filename accordingly -->
+
+                    <div class="single-footer footer-social-container">
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/share/p/1AdYZXeDPi/"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://youtu.be/nnHn_wD_W-M"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Main Menu</h4>
+                    <ul>
+                        <li><a href="../home/index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="../about us/about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="../admission/admission.html"><i class="fas fa-chevron-right"></i> Admission</a>
+                        </li>
+                        <li><a href="../gallery/gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="../pta/facility.html"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../latest news/latest1.html"><i class="fas fa-chevron-right"></i> News &
+                                Updates</a></li>
+                        <li><a href="../Academics/presch/presch.html"><i class="fas fa-chevron-right"></i>
+                                Pre-School</a></li>
+                        <li><a href="../Academics/primary/primary.html"><i class="fas fa-chevron-right"></i> Primary</a>
+                        </li>
+                        <li><a href="../Academics/jhs/jhs.html"><i class="fas fa-chevron-right"></i> JHS</a></li>
+                        <li><a href="../about us/about.html"><i class="fas fa-chevron-right"></i> Our History</a></li>
+                    </ul>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="../contact/contact.html"><i class="fas fa-map-marker-alt"></i> Adenta, New Legon
+                                (Rosa - Rosa)</a></li>
+                        <li><a href="tel:0207563043"><i class="fas fa-mobile-alt"></i> 0207563043</a></li>
+                        <li><a href="tel:0551111186"><i class="fas fa-mobile-alt"></i> 0551111186</a></li>
+                        <li><a href="mailto:motherprovidenciasch@gmail.com"><i class="far fa-envelope"></i>
+                                motherprovidenciasch@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copy">
+                <p>&copy; 2025 All Rights Reserved</p>
+                <p class="powered-by">Powered by <a href="https://innovexlabs.com" target="_blank">InnovexLabs</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        function showForm() {
+            document.getElementById("admission-form").style.display = "flex";
+        }
+    </script>
+
+
+
+
+
+    <script src="main.js"></script>
+
+
+    <!-- Custom Script -->
+    <script src="index.js"></script>
+
+</body>
+
+</html>
